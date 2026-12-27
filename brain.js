@@ -18,10 +18,10 @@
   const points = [];
 
   // Brain-like ellipsoid cloud: wider than tall, with a gentle centre split.
-  for (let i = 0; i < 260; i++) {
+  for (let i = 0; i < 150; i++) {
     const theta = Math.random() * Math.PI * 2;
     const u = Math.random() * 2 - 1;
-    const r = Math.cbrt(Math.random());
+    const r = .82 + Math.random() * .18;
     const s = Math.sqrt(1 - u * u);
     let x = r * s * Math.cos(theta) * 1.22;
     const y = r * u * .76;
@@ -64,8 +64,8 @@
         const a = projected[i], b = projected[j];
         const dx = a.x - b.x, dy = a.y - b.y;
         const dist = dx * dx + dy * dy;
-        if (dist < 5600) {
-          ctx.strokeStyle = `rgba(38,214,226,${.05 + (1 - dist / 5600) * .16})`;
+        if (dist < 2400) {
+          ctx.strokeStyle = `rgba(38,214,226,${.04 + (1 - dist / 2400) * .13})`;
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         }
       }
@@ -86,8 +86,8 @@
 
   window.addEventListener('resize', resize);
   window.addEventListener('pointermove', event => {
-    targetX = (event.clientX / window.innerWidth - .5) * 1.25;
-    targetY = (event.clientY / window.innerHeight - .5) * -.72;
+    targetX = (event.clientX / window.innerWidth - .5) * -1.25;
+    targetY = (event.clientY / window.innerHeight - .5) * .72;
     if (glow && !reduced) {
       glow.style.left = event.clientX + 'px';
       glow.style.top = event.clientY + 'px';
