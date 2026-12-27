@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CogniverseAi | AI help for small businesses</title>
-<meta name="description" content="Plain English AI help for small businesses. One-day workshop, monthly support and done-for-you setup.">
+<title>CogniverseAi | AI for small businesses</title>
+<meta name="description" content="Plain English AI help for small businesses: assistant setup, automation, admin, content, training, support and done-for-you implementation.">
 <link rel="icon" href="assets/logo.jpg">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <div class="cursor-glow" aria-hidden="true"></div>
 <header class="site-header">
   <a class="brand" href="./" aria-label="CogniverseAi home"><img src="assets/logo.jpg" alt="CogniverseAi"></a>
   <nav aria-label="Main navigation">
+    <a href="#services">Services</a>
+    <a href="#finder">Find your route</a>
     <a href="#workshop">Workshop</a>
-    <a href="#support">Support</a>
-    <a href="#done-for-you">Done for you</a>
     <a href="#questions">Questions</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -24,18 +24,37 @@
   <section class="hero">
     <div class="hero-copy reveal">
       <p class="eyebrow">AI help for small businesses</p>
-      <h1>Your own AI assistant, set up properly in one day.</h1>
-      <p class="lead">Plain English help to plan your week, clear boring admin, draft social posts and stay organised, with you approving anything before it goes out.</p>
+      <h1>AI for your small business, made practical.</h1>
+      <p class="lead">Assistant setup, automation, admin, content, training and ongoing support in plain English, with you approving anything before it goes out.</p>
       <div class="actions">
         <a class="button primary" href="#contact">Register interest</a>
-        <a class="button" href="#workshop">See the workshop</a>
+        <a class="button" href="#services">Explore services</a>
       </div>
-      <p class="hero-note">Move your cursor. The brain follows.</p>
+      <p class="hero-note">Move your cursor. Click the brain. It responds.</p>
     </div>
     <div class="brain-panel reveal" aria-label="Interactive rotating digital brain">
       <canvas id="brainCanvas" width="720" height="620"></canvas>
       <img class="brain-logo" src="assets/logo.jpg" alt="">
       <div class="brain-ring" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="services" class="panel reveal">
+    <p class="eyebrow">All your AI requirements</p>
+    <h2>One place for practical AI help.</h2>
+    <div class="service-grid">
+      <button class="service active" data-route="Start with the one-day workshop, then monthly support while confidence grows." data-title="AI assistant setup"><strong>AI assistant setup</strong><span>Your own assistant, organised around your week.</span></button>
+      <button class="service" data-route="Start with a done-for-you setup, mapped around the jobs that eat your time." data-title="Automation"><strong>Automation</strong><span>Reminders, follow-ups and repeat jobs made lighter.</span></button>
+      <button class="service" data-route="Start with an admin tidy-up, then support to keep the system working." data-title="Inbox and admin"><strong>Inbox and admin</strong><span>Planning, summaries, drafts and organisation.</span></button>
+      <button class="service" data-route="Start with content help for posts, reels and listings, always approved by you." data-title="Content and social"><strong>Content and social</strong><span>Posts, reels, ideas and listings drafted for approval.</span></button>
+      <button class="service" data-route="Start with training for you or your team, in plain English and real examples." data-title="Training"><strong>Training</strong><span>Confidence for owners and small teams.</span></button>
+      <button class="service" data-route="Start with monthly support, so help is there as needs change." data-title="Ongoing support"><strong>Ongoing support</strong><span>Guidance, checks and new ideas over time.</span></button>
+    </div>
+    <div id="finder" class="finder" aria-live="polite">
+      <p class="eyebrow">Find your route</p>
+      <h3 id="finderTitle">AI assistant setup</h3>
+      <p id="finderText">Start with the one-day workshop, then monthly support while confidence grows.</p>
+      <a class="button primary" href="#contact">Register interest</a>
     </div>
   </section>
 
@@ -90,6 +109,6 @@
   <span>cogniverseai.co.uk</span>
   <span>Privacy and terms wording to be proofed before launch.</span>
 </footer>
-<script src="brain.js?v=2"></script>
+<script src="brain.js?v=3"></script>
 </body>
 </html>

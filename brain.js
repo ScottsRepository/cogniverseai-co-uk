@@ -97,3 +97,22 @@
   resize();
   requestAnimationFrame(draw);
 })();
+
+// Interactive service finder and brain pulse.
+document.querySelectorAll('.service').forEach(button => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('.service').forEach(item => item.classList.remove('active'));
+    button.classList.add('active');
+    const title = document.getElementById('finderTitle');
+    const text = document.getElementById('finderText');
+    if (title) title.textContent = button.dataset.title;
+    if (text) text.textContent = button.dataset.route;
+  });
+});
+const brainPanel = document.querySelector('.brain-panel');
+if (brainPanel) {
+  brainPanel.addEventListener('click', () => {
+    brainPanel.classList.add('pulse');
+    window.setTimeout(() => brainPanel.classList.remove('pulse'), 650);
+  });
+}

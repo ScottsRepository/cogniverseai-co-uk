@@ -19,3 +19,10 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:860px){.hero,.split{grid-template-columns:1fr}.brain-panel{min-height:440px}.brand img{height:62px}nav{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.brain-ring{animation:none}.reveal{opacity:1;transform:none;transition:none}.cursor-glow{display:none}}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:26px}
+.service{text-align:left;cursor:pointer;color:var(--white);background:rgba(4,9,28,.55);border:1px solid var(--steel);border-radius:18px;padding:22px;font:inherit;transition:.25s}
+.service strong{display:block;color:var(--cyan);font-size:21px;margin-bottom:9px}.service span{color:var(--muted);line-height:1.55}
+.service:hover,.service.active{border-color:var(--cyan);transform:translateY(-4px);box-shadow:0 0 34px rgba(38,214,226,.22)}
+.finder{margin-top:22px;border:1px solid rgba(38,214,226,.6);border-radius:20px;padding:24px;background:radial-gradient(circle at 90% 10%,rgba(38,214,226,.18),transparent 36%),rgba(4,9,28,.6)}
+.finder h3{font-size:30px;margin:8px 0}.finder p{font-size:18px}
+.brain-panel{cursor:pointer}.brain-panel.pulse{box-shadow:0 0 120px rgba(38,214,226,.45),inset 0 0 80px rgba(38,214,226,.2)}
