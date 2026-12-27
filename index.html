@@ -5,21 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CogniverseAi | AI help for small businesses</title>
 <meta name="description" content="Plain English AI help for small businesses. One-day workshop, monthly support and done-for-you setup.">
-<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
+<div class="cursor-glow" aria-hidden="true"></div>
 <header class="site-header">
   <a class="brand" href="./" aria-label="CogniverseAi home"><img src="assets/logo.jpg" alt="CogniverseAi"></a>
   <nav aria-label="Main navigation">
     <a href="#workshop">Workshop</a>
     <a href="#support">Support</a>
     <a href="#done-for-you">Done for you</a>
+    <a href="#questions">Questions</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 <main>
   <section class="hero">
-    <div class="hero-copy">
+    <div class="hero-copy reveal">
       <p class="eyebrow">AI help for small businesses</p>
       <h1>Your own AI assistant, set up properly in one day.</h1>
       <p class="lead">Plain English help to plan your week, clear boring admin, draft social posts and stay organised, with you approving anything before it goes out.</p>
@@ -27,23 +30,66 @@
         <a class="button primary" href="#contact">Register interest</a>
         <a class="button" href="#workshop">See the workshop</a>
       </div>
+      <p class="hero-note">Move your cursor. The brain follows.</p>
     </div>
-    <div class="brain-panel" aria-label="Interactive digital brain">
+    <div class="brain-panel reveal" aria-label="Interactive rotating digital brain">
       <canvas id="brainCanvas" width="720" height="620"></canvas>
       <img class="brain-logo" src="assets/logo.jpg" alt="">
+      <div class="brain-ring" aria-hidden="true"></div>
     </div>
   </section>
+
   <section class="cards" aria-label="Ways to get help">
-    <article id="workshop"><h2>One-day workshop</h2><p>Leave with your assistant set up and your first week planned.</p></article>
-    <article id="support"><h2>Monthly support</h2><p>Guidance, checks and new ideas as your confidence grows.</p></article>
-    <article id="done-for-you"><h2>Done for you</h2><p>Set up around your business, your diary and your weekly jobs.</p></article>
+    <article id="workshop" class="reveal"><span class="card-number">01</span><h2>One-day workshop</h2><p>Leave with your assistant set up, your week planned and a short list of boring jobs it can help with.</p><a href="#day">See how the day works</a></article>
+    <article id="support" class="reveal"><span class="card-number">02</span><h2>Monthly support</h2><p>Guidance, checks and new ideas as your confidence grows, without being left to work it out alone.</p><a href="#contact">Ask about support</a></article>
+    <article id="done-for-you" class="reveal"><span class="card-number">03</span><h2>Done for you</h2><p>Set up around your business, your diary and your weekly jobs, ready for you to approve and use.</p><a href="#contact">Ask about setup</a></article>
   </section>
-  <section id="contact" class="contact">
-    <h2>Register interest</h2>
-    <p>Email <a href="mailto:cogniverseaiuk@gmail.com">cogniverseaiuk@gmail.com</a>. Please never send passwords, codes or bank details.</p>
+
+  <section id="day" class="panel reveal">
+    <p class="eyebrow">The workshop day</p>
+    <h2>Built around real small business life.</h2>
+    <div class="steps">
+      <div><strong>Set up</strong><p>Your assistant, accounts and ground rules, with passwords kept private.</p></div>
+      <div><strong>Plan</strong><p>Your week, diary and priorities turned into a clear plan.</p></div>
+      <div><strong>Clear</strong><p>Boring admin, reminders and follow-ups made lighter.</p></div>
+      <div><strong>Create</strong><p>Social posts, videos and listings drafted for your approval.</p></div>
+      <div><strong>Leave ready</strong><p>A first-week plan you can actually follow.</p></div>
+    </div>
+  </section>
+
+  <section class="panel split reveal">
+    <div>
+      <p class="eyebrow">Who it is for</p>
+      <h2>Owners without an office team.</h2>
+      <p>If the diary, inbox, social posts and follow-ups all land on you, this is designed for your week. No heavy jargon, no hard sell and nothing sent without your approval.</p>
+    </div>
+    <ul class="check-list">
+      <li>Bring your phone and laptop if possible.</li>
+      <li>Bring three weekly jobs you hate.</li>
+      <li>Bring one social post you wish existed.</li>
+      <li>Never bring passwords, codes or bank details.</li>
+    </ul>
+  </section>
+
+  <section id="questions" class="panel reveal">
+    <p class="eyebrow">Questions</p>
+    <h2>Plain answers first.</h2>
+    <details><summary>Do I need to be technical?</summary><p>No. The workshop is in plain English and built around your real jobs.</p></details>
+    <details><summary>Will anything be sent without me?</summary><p>No. You approve anything before it goes out.</p></details>
+    <details><summary>Are prices shown here?</summary><p>Not yet. Scope and costs are being proofed properly before places are sold.</p></details>
+  </section>
+
+  <section id="contact" class="contact reveal">
+    <p class="eyebrow">Register interest</p>
+    <h2>Start with a conversation.</h2>
+    <p>Email <a href="mailto:cogniverseaiuk@gmail.com">cogniverseaiuk@gmail.com</a> with your business type and the weekly job you most want help with.</p>
+    <p class="warning">Please never send passwords, codes or bank details.</p>
   </section>
 </main>
-<footer>cogniverseai.co.uk</footer>
-<script src="brain.js"></script>
+<footer>
+  <span>cogniverseai.co.uk</span>
+  <span>Privacy and terms wording to be proofed before launch.</span>
+</footer>
+<script src="brain.js?v=2"></script>
 </body>
 </html>
